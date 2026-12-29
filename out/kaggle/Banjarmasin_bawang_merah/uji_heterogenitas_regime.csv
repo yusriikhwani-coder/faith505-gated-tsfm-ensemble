@@ -1,0 +1,43 @@
+split,uji,statistik,p,regime,regime_dari
+validasi,Kruskal-Wallis loss relatif Chronos-Bolt,1.3939,0.707,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Kruskal-Wallis loss relatif Chronos-2,8.4641,0.0373,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Kruskal-Wallis loss relatif KAN,4.0738,0.2536,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Kruskal-Wallis loss relatif Mamba,1.5866,0.6624,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Kruskal-Wallis loss relatif Chronos-2+Kalender,1.7273,0.6309,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Kruskal-Wallis loss relatif Random walk,6.7579,0.08,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Chi-kuadrat model terbaik × regime,15.0333,0.2396,"Regime data 0, Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Kruskal-Wallis loss relatif Chronos-Bolt,2.0249,0.3633,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Kruskal-Wallis loss relatif Chronos-2,0.1909,0.909,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Kruskal-Wallis loss relatif KAN,0.251,0.8821,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Kruskal-Wallis loss relatif Mamba,1.7182,0.4235,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Kruskal-Wallis loss relatif Chronos-2+Kalender,0.5336,0.7658,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Kruskal-Wallis loss relatif Random walk,3.1375,0.2083,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+uji,Chi-kuadrat model terbaik × regime,5.5,0.703,"Regime data 2, Regime data 3, Regime data 4",kromosom terbaik
+validasi,Kruskal-Wallis loss relatif Chronos-Bolt,5.0612,0.1674,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+validasi,Kruskal-Wallis loss relatif Chronos-2,2.2449,0.5232,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+validasi,Kruskal-Wallis loss relatif KAN,2.8041,0.4228,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+validasi,Kruskal-Wallis loss relatif Mamba,1.2,0.753,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+validasi,Kruskal-Wallis loss relatif Chronos-2+Kalender,1.902,0.593,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+validasi,Kruskal-Wallis loss relatif Random walk,1.0939,0.7786,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+validasi,Chi-kuadrat model terbaik × regime,14.5714,0.2657,"normal, Lebaran, Natal-Tahun Baru, Maulid (Rabiul Awal)",kalender
+uji,Kruskal-Wallis loss relatif Chronos-Bolt,0.9498,0.8134,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+uji,Kruskal-Wallis loss relatif Chronos-2,1.1065,0.7755,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+uji,Kruskal-Wallis loss relatif KAN,1.2961,0.7301,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+uji,Kruskal-Wallis loss relatif Mamba,3.7558,0.2891,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+uji,Kruskal-Wallis loss relatif Chronos-2+Kalender,4.9394,0.1763,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+uji,Kruskal-Wallis loss relatif Random walk,1.2277,0.7464,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+uji,Chi-kuadrat model terbaik × regime,8.295,0.7617,"normal, pra-Ramadan, Ramadan, Maulid (Rabiul Awal)",kalender
+validasi,Kruskal-Wallis loss relatif Chronos-Bolt,0.8929,0.3447,"normal, hari besar",kalender: hari besar vs normal
+validasi,Kruskal-Wallis loss relatif Chronos-2,0.8929,0.3447,"normal, hari besar",kalender: hari besar vs normal
+validasi,Kruskal-Wallis loss relatif KAN,0.6706,0.4128,"normal, hari besar",kalender: hari besar vs normal
+validasi,Kruskal-Wallis loss relatif Mamba,0.0992,0.7528,"normal, hari besar",kalender: hari besar vs normal
+validasi,Kruskal-Wallis loss relatif Chronos-2+Kalender,1.4325,0.2314,"normal, hari besar",kalender: hari besar vs normal
+validasi,Kruskal-Wallis loss relatif Random walk,0.1429,0.7055,"normal, hari besar",kalender: hari besar vs normal
+validasi,Chi-kuadrat model terbaik × regime,5.6466,0.2271,"normal, hari besar",kalender: hari besar vs normal
+uji,Kruskal-Wallis loss relatif Chronos-Bolt,0.0,1.0,"normal, hari besar",kalender: hari besar vs normal
+uji,Kruskal-Wallis loss relatif Chronos-2,1.0667,0.3017,"normal, hari besar",kalender: hari besar vs normal
+uji,Kruskal-Wallis loss relatif KAN,0.6,0.4386,"normal, hari besar",kalender: hari besar vs normal
+uji,Kruskal-Wallis loss relatif Mamba,0.2042,0.6514,"normal, hari besar",kalender: hari besar vs normal
+uji,Kruskal-Wallis loss relatif Chronos-2+Kalender,0.0667,0.7963,"normal, hari besar",kalender: hari besar vs normal
+uji,Kruskal-Wallis loss relatif Random walk,0.2042,0.6514,"normal, hari besar",kalender: hari besar vs normal
+uji,Chi-kuadrat model terbaik × regime,3.3199,0.5058,"normal, hari besar",kalender: hari besar vs normal

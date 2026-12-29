@@ -1,0 +1,466 @@
+dataset,method,MASE,member
+Banjarmasin_bawang_merah,SVR,0.652931020824131,
+Banjarmasin_bawang_merah,Random Forest,0.7076675528406476,
+Banjarmasin_bawang_merah,XGBoost,0.7808312906286664,
+Banjarmasin_bawang_merah,Best member (validation),0.6127602831927176,Chronos-2
+Banjarmasin_bawang_merah,Mean of all members (recomputed),0.62441244859389,
+Banjarmasin_bawang_merah_ukuran_sedang,SVR,0.653051847430766,
+Banjarmasin_bawang_merah_ukuran_sedang,Random Forest,0.708959234470862,
+Banjarmasin_bawang_merah_ukuran_sedang,XGBoost,0.7804770091116077,
+Banjarmasin_bawang_merah_ukuran_sedang,Best member (validation),0.6117899697322671,Chronos-2
+Banjarmasin_bawang_merah_ukuran_sedang,Mean of all members (recomputed),0.6239456552376849,
+Banjarmasin_bawang_putih,SVR,0.16336703317974718,
+Banjarmasin_bawang_putih,Random Forest,0.18126436894508513,
+Banjarmasin_bawang_putih,XGBoost,0.19234727810846833,
+Banjarmasin_bawang_putih,Best member (validation),0.15362264391703295,Random walk
+Banjarmasin_bawang_putih,Mean of all members (recomputed),0.1664004962614305,
+Banjarmasin_bawang_putih_ukuran_sedang,SVR,0.1623889136066115,
+Banjarmasin_bawang_putih_ukuran_sedang,Random Forest,0.18003363307115386,
+Banjarmasin_bawang_putih_ukuran_sedang,XGBoost,0.19047827639197726,
+Banjarmasin_bawang_putih_ukuran_sedang,Best member (validation),0.1525607362401871,Random walk
+Banjarmasin_bawang_putih_ukuran_sedang,Mean of all members (recomputed),0.1652796559348017,
+Banjarmasin_beras,SVR,0.19815525038146095,
+Banjarmasin_beras,Random Forest,0.37584725457171414,
+Banjarmasin_beras,XGBoost,0.4433814616340898,
+Banjarmasin_beras,Best member (validation),0.17962980810319842,Random walk
+Banjarmasin_beras,Mean of all members (recomputed),0.2698053502015099,
+Banjarmasin_beras_kualitas_bawah_i,SVR,0.09106921317643862,
+Banjarmasin_beras_kualitas_bawah_i,Random Forest,0.22344084131799283,
+Banjarmasin_beras_kualitas_bawah_i,XGBoost,0.31809821432670843,
+Banjarmasin_beras_kualitas_bawah_i,Best member (validation),0.08521595969971786,Random walk
+Banjarmasin_beras_kualitas_bawah_i,Mean of all members (recomputed),0.11307639602227022,
+Banjarmasin_beras_kualitas_bawah_ii,SVR,0.19553955899175623,
+Banjarmasin_beras_kualitas_bawah_ii,Random Forest,0.24702385334777913,
+Banjarmasin_beras_kualitas_bawah_ii,XGBoost,0.48345360033163687,
+Banjarmasin_beras_kualitas_bawah_ii,Best member (validation),0.18457103003641132,Random walk
+Banjarmasin_beras_kualitas_bawah_ii,Mean of all members (recomputed),0.3844104831398474,
+Banjarmasin_beras_kualitas_medium_i,SVR,0.20087849296612126,
+Banjarmasin_beras_kualitas_medium_i,Random Forest,0.48122030356620354,
+Banjarmasin_beras_kualitas_medium_i,XGBoost,1.051092160706084,
+Banjarmasin_beras_kualitas_medium_i,Best member (validation),0.17845073553092952,Random walk
+Banjarmasin_beras_kualitas_medium_i,Mean of all members (recomputed),0.25913387410430644,
+Banjarmasin_beras_kualitas_medium_ii,SVR,0.3492153112284425,
+Banjarmasin_beras_kualitas_medium_ii,Random Forest,0.618672486522368,
+Banjarmasin_beras_kualitas_medium_ii,XGBoost,1.2677792948320354,
+Banjarmasin_beras_kualitas_medium_ii,Best member (validation),0.27217496962332927,Random walk
+Banjarmasin_beras_kualitas_medium_ii,Mean of all members (recomputed),0.3889766658176558,
+Banjarmasin_beras_kualitas_super_i,SVR,0.3316354291274557,
+Banjarmasin_beras_kualitas_super_i,Random Forest,0.350561932921759,
+Banjarmasin_beras_kualitas_super_i,XGBoost,0.8545740736965747,
+Banjarmasin_beras_kualitas_super_i,Best member (validation),0.26373243019317705,Random walk
+Banjarmasin_beras_kualitas_super_i,Mean of all members (recomputed),0.5778050550896119,
+Banjarmasin_beras_kualitas_super_ii,SVR,0.2420052566147227,
+Banjarmasin_beras_kualitas_super_ii,Random Forest,0.3713298966606129,
+Banjarmasin_beras_kualitas_super_ii,XGBoost,0.8221010399748531,
+Banjarmasin_beras_kualitas_super_ii,Best member (validation),0.21994128960421097,Random walk
+Banjarmasin_beras_kualitas_super_ii,Mean of all members (recomputed),0.388800302409151,
+Banjarmasin_cabai_merah,SVR,0.435776943915234,
+Banjarmasin_cabai_merah,Random Forest,0.4546386709118088,
+Banjarmasin_cabai_merah,XGBoost,0.4838694975265888,
+Banjarmasin_cabai_merah,Best member (validation),0.438819041603498,Chronos-2+Kalender
+Banjarmasin_cabai_merah,Mean of all members (recomputed),0.42353042131873503,
+Banjarmasin_cabai_merah_besar,SVR,0.4154706910603046,
+Banjarmasin_cabai_merah_besar,Random Forest,0.4291329020288957,
+Banjarmasin_cabai_merah_besar,XGBoost,0.4743628163193576,
+Banjarmasin_cabai_merah_besar,Best member (validation),0.4074372457311504,Chronos-2+Kalender
+Banjarmasin_cabai_merah_besar,Mean of all members (recomputed),0.4064392795650102,
+Banjarmasin_cabai_merah_keriting,SVR,0.4953604365850211,
+Banjarmasin_cabai_merah_keriting,Random Forest,0.5201308415342318,
+Banjarmasin_cabai_merah_keriting,XGBoost,0.528546971840313,
+Banjarmasin_cabai_merah_keriting,Best member (validation),0.49619993533038526,Chronos-2+Kalender
+Banjarmasin_cabai_merah_keriting,Mean of all members (recomputed),0.4882612274287684,
+Banjarmasin_cabai_rawit,SVR,0.44865117582996134,
+Banjarmasin_cabai_rawit,Random Forest,0.544096383290138,
+Banjarmasin_cabai_rawit,XGBoost,0.5320591476204708,
+Banjarmasin_cabai_rawit,Best member (validation),0.4721163640384193,Mamba
+Banjarmasin_cabai_rawit,Mean of all members (recomputed),0.44693313112371436,
+Banjarmasin_cabai_rawit_hijau,SVR,0.4507309269567335,
+Banjarmasin_cabai_rawit_hijau,Random Forest,0.5628086376952737,
+Banjarmasin_cabai_rawit_hijau,XGBoost,0.5882017242174827,
+Banjarmasin_cabai_rawit_hijau,Best member (validation),0.4814168835243858,Mamba
+Banjarmasin_cabai_rawit_hijau,Mean of all members (recomputed),0.4527693314845513,
+Banjarmasin_cabai_rawit_merah,SVR,0.46269477849234525,
+Banjarmasin_cabai_rawit_merah,Random Forest,0.5554699504538269,
+Banjarmasin_cabai_rawit_merah,XGBoost,0.5731894531894054,
+Banjarmasin_cabai_rawit_merah,Best member (validation),0.4875271820099025,Mamba
+Banjarmasin_cabai_rawit_merah,Mean of all members (recomputed),0.4709634091227384,
+Banjarmasin_daging_ayam,SVR,0.2660787440398299,
+Banjarmasin_daging_ayam,Random Forest,0.2574864403794283,
+Banjarmasin_daging_ayam,XGBoost,0.2896407578382511,
+Banjarmasin_daging_ayam,Best member (validation),0.2518270498606814,Mamba
+Banjarmasin_daging_ayam,Mean of all members (recomputed),0.2543251948236504,
+Banjarmasin_daging_ayam_ras_segar,SVR,0.2662944977743208,
+Banjarmasin_daging_ayam_ras_segar,Random Forest,0.26021616538758185,
+Banjarmasin_daging_ayam_ras_segar,XGBoost,0.2900116455419446,
+Banjarmasin_daging_ayam_ras_segar,Best member (validation),0.2518337189473303,Mamba
+Banjarmasin_daging_ayam_ras_segar,Mean of all members (recomputed),0.2543142935951136,
+Banjarmasin_daging_sapi,SVR,0.1468713799660415,
+Banjarmasin_daging_sapi,Random Forest,0.1776387108237828,
+Banjarmasin_daging_sapi,XGBoost,0.33266374316912795,
+Banjarmasin_daging_sapi,Best member (validation),0.14136874361593463,Random walk
+Banjarmasin_daging_sapi,Mean of all members (recomputed),0.1980435434445946,
+Banjarmasin_daging_sapi_kualitas_1,SVR,0.1814323204023554,
+Banjarmasin_daging_sapi_kualitas_1,Random Forest,0.21691192551792293,
+Banjarmasin_daging_sapi_kualitas_1,XGBoost,0.32027975329130487,
+Banjarmasin_daging_sapi_kualitas_1,Best member (validation),0.17707621529330922,Random walk
+Banjarmasin_daging_sapi_kualitas_1,Mean of all members (recomputed),0.22057924071807586,
+Banjarmasin_daging_sapi_kualitas_2,SVR,0.1446974211329755,
+Banjarmasin_daging_sapi_kualitas_2,Random Forest,0.17463512048628982,
+Banjarmasin_daging_sapi_kualitas_2,XGBoost,0.34294679677138884,
+Banjarmasin_daging_sapi_kualitas_2,Best member (validation),0.14174862609315592,Random walk
+Banjarmasin_daging_sapi_kualitas_2,Mean of all members (recomputed),0.19708368757970304,
+Banjarmasin_gula_pasir,SVR,0.046527386555486334,
+Banjarmasin_gula_pasir,Random Forest,0.08293365353505054,
+Banjarmasin_gula_pasir,XGBoost,0.1042382679188629,
+Banjarmasin_gula_pasir,Best member (validation),0.03606485550567076,Random walk
+Banjarmasin_gula_pasir,Mean of all members (recomputed),0.0464579651223277,
+Banjarmasin_gula_pasir_kualitas_premium,SVR,0.01738134669275233,
+Banjarmasin_gula_pasir_kualitas_premium,Random Forest,0.022795509742460373,
+Banjarmasin_gula_pasir_kualitas_premium,XGBoost,0.057660802706554916,
+Banjarmasin_gula_pasir_kualitas_premium,Best member (validation),0.007742000351909107,Random walk
+Banjarmasin_gula_pasir_kualitas_premium,Mean of all members (recomputed),0.01910055333604946,
+Banjarmasin_gula_pasir_lokal,SVR,0.09170762228318557,
+Banjarmasin_gula_pasir_lokal,Random Forest,0.1380805636965243,
+Banjarmasin_gula_pasir_lokal,XGBoost,0.15924151423597857,
+Banjarmasin_gula_pasir_lokal,Best member (validation),0.0787774914917499,Random walk
+Banjarmasin_gula_pasir_lokal,Mean of all members (recomputed),0.09975555238544155,
+Banjarmasin_minyak_goreng,SVR,0.10680959041936876,
+Banjarmasin_minyak_goreng,Random Forest,0.1911724908120369,
+Banjarmasin_minyak_goreng,XGBoost,0.18477392178250138,
+Banjarmasin_minyak_goreng,Best member (validation),0.08690829638939013,Random walk
+Banjarmasin_minyak_goreng,Mean of all members (recomputed),0.1078482415836029,
+Banjarmasin_minyak_goreng_curah,SVR,0.06302118441037584,
+Banjarmasin_minyak_goreng_curah,Random Forest,0.13031038955085752,
+Banjarmasin_minyak_goreng_curah,XGBoost,0.14722379080802495,
+Banjarmasin_minyak_goreng_curah,Best member (validation),0.05628649398563871,Random walk
+Banjarmasin_minyak_goreng_curah,Mean of all members (recomputed),0.08157565641531873,
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,SVR,0.11704944475489228,
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,Random Forest,0.23262720932954153,
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,XGBoost,0.28356256857190903,
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,Best member (validation),0.09229859630815196,Random walk
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,Mean of all members (recomputed),0.1163227926282501,
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,SVR,0.09575354476883537,
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,Random Forest,0.13638456985612138,
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,XGBoost,0.2067073864283315,
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,Best member (validation),0.07620349806245322,Random walk
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,Mean of all members (recomputed),0.12294886320770752,
+Banjarmasin_telur_ayam,SVR,0.2905798811731257,
+Banjarmasin_telur_ayam,Random Forest,0.40009936021130205,
+Banjarmasin_telur_ayam,XGBoost,0.4728201041931126,
+Banjarmasin_telur_ayam,Best member (validation),0.22901043736081833,Random walk
+Banjarmasin_telur_ayam,Mean of all members (recomputed),0.2955237418489147,
+Banjarmasin_telur_ayam_ras_segar,SVR,0.2904982756697233,
+Banjarmasin_telur_ayam_ras_segar,Random Forest,0.400131351523204,
+Banjarmasin_telur_ayam_ras_segar,XGBoost,0.4728944548517841,
+Banjarmasin_telur_ayam_ras_segar,Best member (validation),0.22901043736081833,Random walk
+Banjarmasin_telur_ayam_ras_segar,Mean of all members (recomputed),0.2954739864409661,
+ETTh1_OT,SVR,0.49481882858098913,
+ETTh1_OT,Random Forest,0.5013113538792089,
+ETTh1_OT,XGBoost,0.513274431466166,
+ETTh1_OT,Best member (validation),0.4612313884725367,Chronos-2
+ETTh1_OT,Mean of all members (recomputed),0.47195230830755613,
+Banjarmasin_hujan_mingguan,SVR,1.082383753594952,
+Banjarmasin_hujan_mingguan,Random Forest,1.100685964249507,
+Banjarmasin_hujan_mingguan,XGBoost,1.1158524223945199,
+Banjarmasin_hujan_mingguan,Best member (validation),0.9379082543085937,Chronos-2
+Banjarmasin_hujan_mingguan,Mean of all members (recomputed),0.9887937199887689,
+PIHPS_Kab_Kotabaru_Beras,SVR,0.08349043646803593,
+PIHPS_Kab_Kotabaru_Beras,Random Forest,0.21015322562859215,
+PIHPS_Kab_Kotabaru_Beras,XGBoost,0.23336284547620753,
+PIHPS_Kab_Kotabaru_Beras,Best member (validation),0.08296479237263799,Random walk
+PIHPS_Kab_Kotabaru_Beras,Mean of all members (recomputed),0.10861644791277783,
+PIHPS_Kab_Kotabaru_Bawang_Merah,SVR,0.5693612796576754,
+PIHPS_Kab_Kotabaru_Bawang_Merah,Random Forest,0.5590588250269294,
+PIHPS_Kab_Kotabaru_Bawang_Merah,XGBoost,0.56956788966558,
+PIHPS_Kab_Kotabaru_Bawang_Merah,Best member (validation),0.5855613435378823,Chronos-2
+PIHPS_Kab_Kotabaru_Bawang_Merah,Mean of all members (recomputed),0.5375013622369433,
+PIHPS_Kab_Kotabaru_Bawang_Putih,SVR,0.22874621497428235,
+PIHPS_Kab_Kotabaru_Bawang_Putih,Random Forest,0.2687877583018317,
+PIHPS_Kab_Kotabaru_Bawang_Putih,XGBoost,0.29039108689055265,
+PIHPS_Kab_Kotabaru_Bawang_Putih,Best member (validation),0.22662153554076167,Random walk
+PIHPS_Kab_Kotabaru_Bawang_Putih,Mean of all members (recomputed),0.2800860351525908,
+PIHPS_Kab_Kotabaru_Cabai_Merah,SVR,0.5000940850040212,
+PIHPS_Kab_Kotabaru_Cabai_Merah,Random Forest,0.5020546582398328,
+PIHPS_Kab_Kotabaru_Cabai_Merah,XGBoost,0.5500081907196143,
+PIHPS_Kab_Kotabaru_Cabai_Merah,Best member (validation),0.4925569255853316,Chronos-2+Kalender
+PIHPS_Kab_Kotabaru_Cabai_Merah,Mean of all members (recomputed),0.47029592115160984,
+PIHPS_Kab_Kotabaru_Cabai_Rawit,SVR,0.32650079372455004,
+PIHPS_Kab_Kotabaru_Cabai_Rawit,Random Forest,0.32115758925718907,
+PIHPS_Kab_Kotabaru_Cabai_Rawit,XGBoost,0.33092672244291527,
+PIHPS_Kab_Kotabaru_Cabai_Rawit,Best member (validation),0.3565405421821275,Mamba
+PIHPS_Kab_Kotabaru_Cabai_Rawit,Mean of all members (recomputed),0.3287942024122669,
+PIHPS_Kab_Kotabaru_Daging_Ayam,SVR,0.32245021856139267,
+PIHPS_Kab_Kotabaru_Daging_Ayam,Random Forest,0.3647623163005746,
+PIHPS_Kab_Kotabaru_Daging_Ayam,XGBoost,0.44408283212029936,
+PIHPS_Kab_Kotabaru_Daging_Ayam,Best member (validation),0.28070381129498384,Chronos-2
+PIHPS_Kab_Kotabaru_Daging_Ayam,Mean of all members (recomputed),0.28177789841739537,
+PIHPS_Kab_Kotabaru_Daging_Sapi,SVR,0.12999382454500938,
+PIHPS_Kab_Kotabaru_Daging_Sapi,Random Forest,0.17465426724975844,
+PIHPS_Kab_Kotabaru_Daging_Sapi,XGBoost,0.1960605812570615,
+PIHPS_Kab_Kotabaru_Daging_Sapi,Best member (validation),0.12461538461538463,Random walk
+PIHPS_Kab_Kotabaru_Daging_Sapi,Mean of all members (recomputed),0.13420764984845326,
+PIHPS_Kab_Kotabaru_Telur_Ayam,SVR,0.1511578947425799,
+PIHPS_Kab_Kotabaru_Telur_Ayam,Random Forest,0.22822059711161674,
+PIHPS_Kab_Kotabaru_Telur_Ayam,XGBoost,0.250151410814847,
+PIHPS_Kab_Kotabaru_Telur_Ayam,Best member (validation),0.131041974737503,Random walk
+PIHPS_Kab_Kotabaru_Telur_Ayam,Mean of all members (recomputed),0.15827971572333313,
+PIHPS_Kab_Kotabaru_Gula_Pasir,SVR,0.10111214859513197,
+PIHPS_Kab_Kotabaru_Gula_Pasir,Random Forest,0.16370823566218282,
+PIHPS_Kab_Kotabaru_Gula_Pasir,XGBoost,0.19528628318718397,
+PIHPS_Kab_Kotabaru_Gula_Pasir,Best member (validation),0.09554353817028652,Random walk
+PIHPS_Kab_Kotabaru_Gula_Pasir,Mean of all members (recomputed),0.13706336456777354,
+PIHPS_Kab_Kotabaru_Minyak_Goreng,SVR,0.034167921337474816,
+PIHPS_Kab_Kotabaru_Minyak_Goreng,Random Forest,0.08506736309467398,
+PIHPS_Kab_Kotabaru_Minyak_Goreng,XGBoost,0.09136663996750786,
+PIHPS_Kab_Kotabaru_Minyak_Goreng,Best member (validation),0.021761638039137506,Random walk
+PIHPS_Kab_Kotabaru_Minyak_Goreng,Mean of all members (recomputed),0.05033420011892859,
+PIHPS_Kota_Tanjung_Beras,SVR,0.18342124240332358,
+PIHPS_Kota_Tanjung_Beras,Random Forest,0.20960254969944564,
+PIHPS_Kota_Tanjung_Beras,XGBoost,0.21194681002767057,
+PIHPS_Kota_Tanjung_Beras,Best member (validation),0.15867678092739407,Random walk
+PIHPS_Kota_Tanjung_Beras,Mean of all members (recomputed),0.2270588893087321,
+PIHPS_Kota_Tanjung_Bawang_Merah,SVR,0.6139740606907771,
+PIHPS_Kota_Tanjung_Bawang_Merah,Random Forest,0.6169319137124574,
+PIHPS_Kota_Tanjung_Bawang_Merah,XGBoost,0.6288610782877445,
+PIHPS_Kota_Tanjung_Bawang_Merah,Best member (validation),0.5348746514761079,Chronos-2+Kalender
+PIHPS_Kota_Tanjung_Bawang_Merah,Mean of all members (recomputed),0.5696558480488673,
+PIHPS_Kota_Tanjung_Bawang_Putih,SVR,0.12108989443391852,
+PIHPS_Kota_Tanjung_Bawang_Putih,Random Forest,0.15894183638789003,
+PIHPS_Kota_Tanjung_Bawang_Putih,XGBoost,0.17371393447643274,
+PIHPS_Kota_Tanjung_Bawang_Putih,Best member (validation),0.10856212343266569,Random walk
+PIHPS_Kota_Tanjung_Bawang_Putih,Mean of all members (recomputed),0.13953621063853608,
+PIHPS_Kota_Tanjung_Cabai_Merah,SVR,0.5802966461784889,
+PIHPS_Kota_Tanjung_Cabai_Merah,Random Forest,0.5713056005661851,
+PIHPS_Kota_Tanjung_Cabai_Merah,XGBoost,0.6192429092727152,
+PIHPS_Kota_Tanjung_Cabai_Merah,Best member (validation),0.5864973451478116,Chronos-2+Kalender
+PIHPS_Kota_Tanjung_Cabai_Merah,Mean of all members (recomputed),0.5571258978268655,
+PIHPS_Kota_Tanjung_Cabai_Rawit,SVR,0.5146919290982489,
+PIHPS_Kota_Tanjung_Cabai_Rawit,Random Forest,0.5489871470220425,
+PIHPS_Kota_Tanjung_Cabai_Rawit,XGBoost,0.5575413040530919,
+PIHPS_Kota_Tanjung_Cabai_Rawit,Best member (validation),0.5356189297676619,Mamba
+PIHPS_Kota_Tanjung_Cabai_Rawit,Mean of all members (recomputed),0.5286990685603797,
+PIHPS_Kota_Tanjung_Daging_Ayam,SVR,0.5462232303357202,
+PIHPS_Kota_Tanjung_Daging_Ayam,Random Forest,0.5540820666941332,
+PIHPS_Kota_Tanjung_Daging_Ayam,XGBoost,0.6286192721866269,
+PIHPS_Kota_Tanjung_Daging_Ayam,Best member (validation),0.4941872482645834,Chronos-Bolt
+PIHPS_Kota_Tanjung_Daging_Ayam,Mean of all members (recomputed),0.5044929786553887,
+PIHPS_Kota_Tanjung_Daging_Sapi,SVR,0.04017722705210935,
+PIHPS_Kota_Tanjung_Daging_Sapi,Random Forest,0.11793882347161423,
+PIHPS_Kota_Tanjung_Daging_Sapi,XGBoost,0.1381655156644539,
+PIHPS_Kota_Tanjung_Daging_Sapi,Best member (validation),0.03422132154932732,Random walk
+PIHPS_Kota_Tanjung_Daging_Sapi,Mean of all members (recomputed),0.050597021492109755,
+PIHPS_Kota_Tanjung_Telur_Ayam,SVR,0.30337442213902116,
+PIHPS_Kota_Tanjung_Telur_Ayam,Random Forest,0.3354544521994662,
+PIHPS_Kota_Tanjung_Telur_Ayam,XGBoost,0.3688521936573339,
+PIHPS_Kota_Tanjung_Telur_Ayam,Best member (validation),0.23465907454568644,Random walk
+PIHPS_Kota_Tanjung_Telur_Ayam,Mean of all members (recomputed),0.2770401575701955,
+PIHPS_Kota_Tanjung_Gula_Pasir,SVR,0.15188157885184228,
+PIHPS_Kota_Tanjung_Gula_Pasir,Random Forest,0.25905186400956676,
+PIHPS_Kota_Tanjung_Gula_Pasir,XGBoost,0.3498472015658089,
+PIHPS_Kota_Tanjung_Gula_Pasir,Best member (validation),0.14686718153476566,Random walk
+PIHPS_Kota_Tanjung_Gula_Pasir,Mean of all members (recomputed),0.1873519751071637,
+PIHPS_Kota_Tanjung_Minyak_Goreng,SVR,0.040423156184349815,
+PIHPS_Kota_Tanjung_Minyak_Goreng,Random Forest,0.07477536303227547,
+PIHPS_Kota_Tanjung_Minyak_Goreng,XGBoost,0.07183030150942916,
+PIHPS_Kota_Tanjung_Minyak_Goreng,Best member (validation),0.0337554201918629,Random walk
+PIHPS_Kota_Tanjung_Minyak_Goreng,Mean of all members (recomputed),0.06819915161117864,
+PIHPS_Kota_Pontianak_Beras,SVR,0.48859982181932726,
+PIHPS_Kota_Pontianak_Beras,Random Forest,0.5269928086107716,
+PIHPS_Kota_Pontianak_Beras,XGBoost,0.8728019615930396,
+PIHPS_Kota_Pontianak_Beras,Best member (validation),0.5044054643925309,Random walk
+PIHPS_Kota_Pontianak_Beras,Mean of all members (recomputed),0.5789413939354136,
+PIHPS_Kota_Pontianak_Bawang_Merah,SVR,0.8234210409663093,
+PIHPS_Kota_Pontianak_Bawang_Merah,Random Forest,0.8322052029906216,
+PIHPS_Kota_Pontianak_Bawang_Merah,XGBoost,0.8518275850027388,
+PIHPS_Kota_Pontianak_Bawang_Merah,Best member (validation),0.7519566085755648,Chronos-2
+PIHPS_Kota_Pontianak_Bawang_Merah,Mean of all members (recomputed),0.7786094227913166,
+PIHPS_Kota_Pontianak_Bawang_Putih,SVR,0.3168735225032672,
+PIHPS_Kota_Pontianak_Bawang_Putih,Random Forest,0.38980748111301033,
+PIHPS_Kota_Pontianak_Bawang_Putih,XGBoost,0.4031347935132213,
+PIHPS_Kota_Pontianak_Bawang_Putih,Best member (validation),0.3163104691175364,Random walk
+PIHPS_Kota_Pontianak_Bawang_Putih,Mean of all members (recomputed),0.31092118889455334,
+PIHPS_Kota_Pontianak_Cabai_Merah,SVR,1.0510868410761494,
+PIHPS_Kota_Pontianak_Cabai_Merah,Random Forest,1.0192129617848624,
+PIHPS_Kota_Pontianak_Cabai_Merah,XGBoost,1.0251665188652361,
+PIHPS_Kota_Pontianak_Cabai_Merah,Best member (validation),1.085221656003278,Chronos-2
+PIHPS_Kota_Pontianak_Cabai_Merah,Mean of all members (recomputed),1.0467643706031577,
+PIHPS_Kota_Pontianak_Cabai_Rawit,SVR,0.6704940615320214,
+PIHPS_Kota_Pontianak_Cabai_Rawit,Random Forest,0.672291405326449,
+PIHPS_Kota_Pontianak_Cabai_Rawit,XGBoost,0.716222343703251,
+PIHPS_Kota_Pontianak_Cabai_Rawit,Best member (validation),0.6725240331647083,Chronos-2+Kalender
+PIHPS_Kota_Pontianak_Cabai_Rawit,Mean of all members (recomputed),0.6876128005039467,
+PIHPS_Kota_Pontianak_Daging_Ayam,SVR,0.5125397407906666,
+PIHPS_Kota_Pontianak_Daging_Ayam,Random Forest,0.5149755690733844,
+PIHPS_Kota_Pontianak_Daging_Ayam,XGBoost,0.6194706480819689,
+PIHPS_Kota_Pontianak_Daging_Ayam,Best member (validation),0.562218387043308,Chronos-2+Kalender
+PIHPS_Kota_Pontianak_Daging_Ayam,Mean of all members (recomputed),0.49275502165497603,
+PIHPS_Kota_Pontianak_Daging_Sapi,SVR,0.19240015778136407,
+PIHPS_Kota_Pontianak_Daging_Sapi,Random Forest,0.23669991578558464,
+PIHPS_Kota_Pontianak_Daging_Sapi,XGBoost,0.23053989592775678,
+PIHPS_Kota_Pontianak_Daging_Sapi,Best member (validation),0.18440713917016568,Random walk
+PIHPS_Kota_Pontianak_Daging_Sapi,Mean of all members (recomputed),0.19706115709420235,
+PIHPS_Kota_Pontianak_Telur_Ayam,SVR,0.3036991640313856,
+PIHPS_Kota_Pontianak_Telur_Ayam,Random Forest,0.3079853841568353,
+PIHPS_Kota_Pontianak_Telur_Ayam,XGBoost,0.3319565700973471,
+PIHPS_Kota_Pontianak_Telur_Ayam,Best member (validation),0.28762435475779935,Chronos-2+Kalender
+PIHPS_Kota_Pontianak_Telur_Ayam,Mean of all members (recomputed),0.29909598201682575,
+PIHPS_Kota_Pontianak_Gula_Pasir,SVR,0.07389168014767214,
+PIHPS_Kota_Pontianak_Gula_Pasir,Random Forest,0.12174514315691642,
+PIHPS_Kota_Pontianak_Gula_Pasir,XGBoost,0.17640859264779774,
+PIHPS_Kota_Pontianak_Gula_Pasir,Best member (validation),0.08076975546071409,Chronos-2
+PIHPS_Kota_Pontianak_Gula_Pasir,Mean of all members (recomputed),0.09209376570554098,
+PIHPS_Kota_Pontianak_Minyak_Goreng,SVR,0.07896208126359122,
+PIHPS_Kota_Pontianak_Minyak_Goreng,Random Forest,0.15802923514900716,
+PIHPS_Kota_Pontianak_Minyak_Goreng,XGBoost,0.2146996108837496,
+PIHPS_Kota_Pontianak_Minyak_Goreng,Best member (validation),0.08740829840198482,Chronos-2
+PIHPS_Kota_Pontianak_Minyak_Goreng,Mean of all members (recomputed),0.07774279156761311,
+PIHPS_Kota_Palangkaraya_Beras,SVR,0.2180784541318828,
+PIHPS_Kota_Palangkaraya_Beras,Random Forest,0.2409505536955265,
+PIHPS_Kota_Palangkaraya_Beras,XGBoost,0.41756590418450545,
+PIHPS_Kota_Palangkaraya_Beras,Best member (validation),0.17446417858581528,Random walk
+PIHPS_Kota_Palangkaraya_Beras,Mean of all members (recomputed),0.2662472150714053,
+PIHPS_Kota_Palangkaraya_Bawang_Merah,SVR,0.6406551326110093,
+PIHPS_Kota_Palangkaraya_Bawang_Merah,Random Forest,0.6579481930127634,
+PIHPS_Kota_Palangkaraya_Bawang_Merah,XGBoost,0.7288576848718692,
+PIHPS_Kota_Palangkaraya_Bawang_Merah,Best member (validation),0.5799524847228512,Chronos-2+Kalender
+PIHPS_Kota_Palangkaraya_Bawang_Merah,Mean of all members (recomputed),0.581950658619733,
+PIHPS_Kota_Palangkaraya_Bawang_Putih,SVR,0.13504070026982232,
+PIHPS_Kota_Palangkaraya_Bawang_Putih,Random Forest,0.18500513587570608,
+PIHPS_Kota_Palangkaraya_Bawang_Putih,XGBoost,0.1865276254241816,
+PIHPS_Kota_Palangkaraya_Bawang_Putih,Best member (validation),0.1264513840733596,Random walk
+PIHPS_Kota_Palangkaraya_Bawang_Putih,Mean of all members (recomputed),0.14304444907779518,
+PIHPS_Kota_Palangkaraya_Cabai_Merah,SVR,0.5264830446898503,
+PIHPS_Kota_Palangkaraya_Cabai_Merah,Random Forest,0.5386037700772096,
+PIHPS_Kota_Palangkaraya_Cabai_Merah,XGBoost,0.5910530482953382,
+PIHPS_Kota_Palangkaraya_Cabai_Merah,Best member (validation),0.508923653647731,Chronos-2
+PIHPS_Kota_Palangkaraya_Cabai_Merah,Mean of all members (recomputed),0.4887096022069074,
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,SVR,0.5911039988057288,
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,Random Forest,0.5822357289795899,
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,XGBoost,0.6072358036531753,
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,Best member (validation),0.6035550184380047,Chronos-2+Kalender
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,Mean of all members (recomputed),0.5882371286527676,
+PIHPS_Kota_Palangkaraya_Daging_Ayam,SVR,0.5230688109162107,
+PIHPS_Kota_Palangkaraya_Daging_Ayam,Random Forest,0.5393500439183032,
+PIHPS_Kota_Palangkaraya_Daging_Ayam,XGBoost,0.5921953913874726,
+PIHPS_Kota_Palangkaraya_Daging_Ayam,Best member (validation),0.5372389210498498,Chronos-2+Kalender
+PIHPS_Kota_Palangkaraya_Daging_Ayam,Mean of all members (recomputed),0.5035487413871841,
+PIHPS_Kota_Palangkaraya_Daging_Sapi,SVR,0.08933092733329444,
+PIHPS_Kota_Palangkaraya_Daging_Sapi,Random Forest,0.07909128750331756,
+PIHPS_Kota_Palangkaraya_Daging_Sapi,XGBoost,0.10811466556335629,
+PIHPS_Kota_Palangkaraya_Daging_Sapi,Best member (validation),0.0797797666416905,Random walk
+PIHPS_Kota_Palangkaraya_Daging_Sapi,Mean of all members (recomputed),0.09061921006899727,
+PIHPS_Kota_Palangkaraya_Telur_Ayam,SVR,0.2810823965230638,
+PIHPS_Kota_Palangkaraya_Telur_Ayam,Random Forest,0.33256623367356825,
+PIHPS_Kota_Palangkaraya_Telur_Ayam,XGBoost,0.36297381324173483,
+PIHPS_Kota_Palangkaraya_Telur_Ayam,Best member (validation),0.2638637187386734,Random walk
+PIHPS_Kota_Palangkaraya_Telur_Ayam,Mean of all members (recomputed),0.30555546019341523,
+PIHPS_Kota_Palangkaraya_Gula_Pasir,SVR,0.09241749624005312,
+PIHPS_Kota_Palangkaraya_Gula_Pasir,Random Forest,0.09558059757775006,
+PIHPS_Kota_Palangkaraya_Gula_Pasir,XGBoost,0.11476740746508705,
+PIHPS_Kota_Palangkaraya_Gula_Pasir,Best member (validation),0.08836934625681715,Random walk
+PIHPS_Kota_Palangkaraya_Gula_Pasir,Mean of all members (recomputed),0.10127755621269084,
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,SVR,0.05090006723517166,
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,Random Forest,0.06196773147715325,
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,XGBoost,0.0607445084494517,
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,Best member (validation),0.036906104626984196,Random walk
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,Mean of all members (recomputed),0.04931031356070485,
+PIHPS_Kota_Samarinda_Beras,SVR,0.1763574036525231,
+PIHPS_Kota_Samarinda_Beras,Random Forest,0.19346858355385121,
+PIHPS_Kota_Samarinda_Beras,XGBoost,0.2656793111900882,
+PIHPS_Kota_Samarinda_Beras,Best member (validation),0.16357442643931266,Random walk
+PIHPS_Kota_Samarinda_Beras,Mean of all members (recomputed),0.21080129560881813,
+PIHPS_Kota_Samarinda_Bawang_Merah,SVR,0.5903131568963506,
+PIHPS_Kota_Samarinda_Bawang_Merah,Random Forest,0.6444106211253025,
+PIHPS_Kota_Samarinda_Bawang_Merah,XGBoost,0.6945813731719043,
+PIHPS_Kota_Samarinda_Bawang_Merah,Best member (validation),0.5570505168409761,Chronos-2+Kalender
+PIHPS_Kota_Samarinda_Bawang_Merah,Mean of all members (recomputed),0.5829076438043492,
+PIHPS_Kota_Samarinda_Bawang_Putih,SVR,0.1938408940809142,
+PIHPS_Kota_Samarinda_Bawang_Putih,Random Forest,0.20523764773302952,
+PIHPS_Kota_Samarinda_Bawang_Putih,XGBoost,0.23219139528389818,
+PIHPS_Kota_Samarinda_Bawang_Putih,Best member (validation),0.18826843831624557,Random walk
+PIHPS_Kota_Samarinda_Bawang_Putih,Mean of all members (recomputed),0.18638221638773395,
+PIHPS_Kota_Samarinda_Cabai_Merah,SVR,0.48940135217710684,
+PIHPS_Kota_Samarinda_Cabai_Merah,Random Forest,0.48678394810820846,
+PIHPS_Kota_Samarinda_Cabai_Merah,XGBoost,0.5126626055652953,
+PIHPS_Kota_Samarinda_Cabai_Merah,Best member (validation),0.48914522934992294,Chronos-2+Kalender
+PIHPS_Kota_Samarinda_Cabai_Merah,Mean of all members (recomputed),0.48634323482106956,
+PIHPS_Kota_Samarinda_Cabai_Rawit,SVR,0.5339308671250301,
+PIHPS_Kota_Samarinda_Cabai_Rawit,Random Forest,0.6210905313767799,
+PIHPS_Kota_Samarinda_Cabai_Rawit,XGBoost,0.6373651752541082,
+PIHPS_Kota_Samarinda_Cabai_Rawit,Best member (validation),0.5201202627471873,Chronos-2+Kalender
+PIHPS_Kota_Samarinda_Cabai_Rawit,Mean of all members (recomputed),0.5439907545298572,
+PIHPS_Kota_Samarinda_Daging_Ayam,SVR,0.5245779446369871,
+PIHPS_Kota_Samarinda_Daging_Ayam,Random Forest,0.539895341467466,
+PIHPS_Kota_Samarinda_Daging_Ayam,XGBoost,0.6256606940821252,
+PIHPS_Kota_Samarinda_Daging_Ayam,Best member (validation),0.48596119834327706,Mamba
+PIHPS_Kota_Samarinda_Daging_Ayam,Mean of all members (recomputed),0.4776160720788071,
+PIHPS_Kota_Samarinda_Daging_Sapi,SVR,0.26952775073338386,
+PIHPS_Kota_Samarinda_Daging_Sapi,Random Forest,0.34193517445705734,
+PIHPS_Kota_Samarinda_Daging_Sapi,XGBoost,0.41338226827801167,
+PIHPS_Kota_Samarinda_Daging_Sapi,Best member (validation),0.23571965966798147,Random walk
+PIHPS_Kota_Samarinda_Daging_Sapi,Mean of all members (recomputed),0.25502298962988484,
+PIHPS_Kota_Samarinda_Telur_Ayam,SVR,0.2327055514011168,
+PIHPS_Kota_Samarinda_Telur_Ayam,Random Forest,0.24230443285709446,
+PIHPS_Kota_Samarinda_Telur_Ayam,XGBoost,0.26485499994546585,
+PIHPS_Kota_Samarinda_Telur_Ayam,Best member (validation),0.24184752659758393,Chronos-2+Kalender
+PIHPS_Kota_Samarinda_Telur_Ayam,Mean of all members (recomputed),0.27504566957423243,
+PIHPS_Kota_Samarinda_Gula_Pasir,SVR,0.12893307222991576,
+PIHPS_Kota_Samarinda_Gula_Pasir,Random Forest,0.2861865315197592,
+PIHPS_Kota_Samarinda_Gula_Pasir,XGBoost,0.3455766701865081,
+PIHPS_Kota_Samarinda_Gula_Pasir,Best member (validation),0.11577274757836048,Random walk
+PIHPS_Kota_Samarinda_Gula_Pasir,Mean of all members (recomputed),0.1678654412624004,
+PIHPS_Kota_Samarinda_Minyak_Goreng,SVR,0.05413177846044734,
+PIHPS_Kota_Samarinda_Minyak_Goreng,Random Forest,0.09960678002998584,
+PIHPS_Kota_Samarinda_Minyak_Goreng,XGBoost,0.12442871111406863,
+PIHPS_Kota_Samarinda_Minyak_Goreng,Best member (validation),0.05086797661451272,Random walk
+PIHPS_Kota_Samarinda_Minyak_Goreng,Mean of all members (recomputed),0.07572699257052944,
+PIHPS_Kota_Balikpapan_Beras,SVR,0.6086132486312247,
+PIHPS_Kota_Balikpapan_Beras,Random Forest,0.6562568610673766,
+PIHPS_Kota_Balikpapan_Beras,XGBoost,0.7206182168038994,
+PIHPS_Kota_Balikpapan_Beras,Best member (validation),0.5545876642960345,Random walk
+PIHPS_Kota_Balikpapan_Beras,Mean of all members (recomputed),0.5903544950444278,
+PIHPS_Kota_Balikpapan_Bawang_Merah,SVR,0.3388630308119663,
+PIHPS_Kota_Balikpapan_Bawang_Merah,Random Forest,0.4178962211288975,
+PIHPS_Kota_Balikpapan_Bawang_Merah,XGBoost,0.43168037654617314,
+PIHPS_Kota_Balikpapan_Bawang_Merah,Best member (validation),0.3471724371152584,Chronos-2+Kalender
+PIHPS_Kota_Balikpapan_Bawang_Merah,Mean of all members (recomputed),0.36015379028592037,
+PIHPS_Kota_Balikpapan_Bawang_Putih,SVR,0.144594749075417,
+PIHPS_Kota_Balikpapan_Bawang_Putih,Random Forest,0.1756517873603485,
+PIHPS_Kota_Balikpapan_Bawang_Putih,XGBoost,0.1722809757475179,
+PIHPS_Kota_Balikpapan_Bawang_Putih,Best member (validation),0.11898505021649151,Random walk
+PIHPS_Kota_Balikpapan_Bawang_Putih,Mean of all members (recomputed),0.1293595527039152,
+PIHPS_Kota_Balikpapan_Cabai_Merah,SVR,0.4896211311791481,
+PIHPS_Kota_Balikpapan_Cabai_Merah,Random Forest,0.49057250726509777,
+PIHPS_Kota_Balikpapan_Cabai_Merah,XGBoost,0.5314661566876027,
+PIHPS_Kota_Balikpapan_Cabai_Merah,Best member (validation),0.48667211304609814,Chronos-2+Kalender
+PIHPS_Kota_Balikpapan_Cabai_Merah,Mean of all members (recomputed),0.49968253853629124,
+PIHPS_Kota_Balikpapan_Cabai_Rawit,SVR,0.5554218142953741,
+PIHPS_Kota_Balikpapan_Cabai_Rawit,Random Forest,0.649347311152389,
+PIHPS_Kota_Balikpapan_Cabai_Rawit,XGBoost,0.6651012723302763,
+PIHPS_Kota_Balikpapan_Cabai_Rawit,Best member (validation),0.5600057796853822,Chronos-2+Kalender
+PIHPS_Kota_Balikpapan_Cabai_Rawit,Mean of all members (recomputed),0.5899461347825827,
+PIHPS_Kota_Balikpapan_Daging_Ayam,SVR,0.3722712241883553,
+PIHPS_Kota_Balikpapan_Daging_Ayam,Random Forest,0.36284953117706314,
+PIHPS_Kota_Balikpapan_Daging_Ayam,XGBoost,0.4007830032929951,
+PIHPS_Kota_Balikpapan_Daging_Ayam,Best member (validation),0.3416857779231712,Random walk
+PIHPS_Kota_Balikpapan_Daging_Ayam,Mean of all members (recomputed),0.33627063239848454,
+PIHPS_Kota_Balikpapan_Daging_Sapi,SVR,0.25420660057117633,
+PIHPS_Kota_Balikpapan_Daging_Sapi,Random Forest,0.27228021790441487,
+PIHPS_Kota_Balikpapan_Daging_Sapi,XGBoost,0.32721723956976445,
+PIHPS_Kota_Balikpapan_Daging_Sapi,Best member (validation),0.24995267178783934,Random walk
+PIHPS_Kota_Balikpapan_Daging_Sapi,Mean of all members (recomputed),0.2775757863966015,
+PIHPS_Kota_Balikpapan_Telur_Ayam,SVR,0.3629828385400864,
+PIHPS_Kota_Balikpapan_Telur_Ayam,Random Forest,0.3487583942026344,
+PIHPS_Kota_Balikpapan_Telur_Ayam,XGBoost,0.4036880110703004,
+PIHPS_Kota_Balikpapan_Telur_Ayam,Best member (validation),0.28644203292284476,Random walk
+PIHPS_Kota_Balikpapan_Telur_Ayam,Mean of all members (recomputed),0.3394436946227835,
+PIHPS_Kota_Balikpapan_Gula_Pasir,SVR,0.06749193271206409,
+PIHPS_Kota_Balikpapan_Gula_Pasir,Random Forest,0.09504801358414296,
+PIHPS_Kota_Balikpapan_Gula_Pasir,XGBoost,0.11849886869981222,
+PIHPS_Kota_Balikpapan_Gula_Pasir,Best member (validation),0.05345530476285174,Random walk
+PIHPS_Kota_Balikpapan_Gula_Pasir,Mean of all members (recomputed),0.10941719311038192,
+PIHPS_Kota_Balikpapan_Minyak_Goreng,SVR,0.10802869917109041,
+PIHPS_Kota_Balikpapan_Minyak_Goreng,Random Forest,0.3046061711244624,
+PIHPS_Kota_Balikpapan_Minyak_Goreng,XGBoost,0.3171775369199631,
+PIHPS_Kota_Balikpapan_Minyak_Goreng,Best member (validation),0.09642376210220406,Random walk
+PIHPS_Kota_Balikpapan_Minyak_Goreng,Mean of all members (recomputed),0.15880007551679984,

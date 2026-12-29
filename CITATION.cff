@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Code and data for: Statistically Gated Hierarchical Ensembles of Time-Series Foundation Models for Food-Price Forecasting"
+type: software
+authors:
+  - family-names: Ikhwani
+    given-names: Yusri
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+    orcid: "https://orcid.org/0009-0006-8614-6706"
+  - family-names: Rasyidan
+    given-names: Muhammad
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+  - family-names: Hasbi
+    given-names: Muhammad
+    affiliation: "Universitas Islam Kalimantan Muhammad Arsyad Al Banjari"
+# doi: 10.5281/zenodo.XXXXXXX   <- fill in after the Zenodo release
+date-released: 2026-12-28

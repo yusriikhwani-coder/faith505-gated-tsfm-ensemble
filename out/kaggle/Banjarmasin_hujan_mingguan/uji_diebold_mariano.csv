@@ -1,0 +1,13 @@
+pembanding,DM,p
+Chronos-Bolt,-1.1858,0.2373
+Chronos-2,0.1319,0.8952
+KAN,-3.0228,0.0029
+Mamba,-3.0064,0.003
+Random walk,-4.468,0.0
+Rata-rata,-2.8755,0.0045
+Median,-1.7785,0.0771
+Inverse-error,-2.8606,0.0048
+Stacking (ridge+),-1.8359,0.0681
+Dinamis-error (ADE-sederhana),-2.8948,0.0043
+CRIM (EAAI 2023),-1.903,0.0587
+Seasonal naive,-5.4917,0.0

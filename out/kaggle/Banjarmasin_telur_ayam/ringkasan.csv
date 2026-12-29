@@ -1,0 +1,25 @@
+,,MASE,MASE,sMAPE,sMAPE,MAE,MAE,RMSE,RMSE
+,,mean,std,mean,std,mean,std,mean,std
+group,method,,,,,,,,
+ablasi,Ablasi: hanya gerbang heterogenitas,0.2423,0.0019,2.1002,0.0176,617.0232,4.8715,894.6949,4.1143
+ablasi,Ablasi: hanya regime data,0.2468,0.0096,2.142,0.0877,628.6238,24.4416,903.6815,19.2333
+ablasi,Ablasi: hanya regime kalender,0.2347,0.0054,2.0283,0.0509,597.6532,13.6904,889.3382,5.0717
+ablasi,Ablasi: hibrida kalender+data (tetap),0.2355,0.0064,2.0355,0.0607,599.7205,16.4231,889.5967,4.762
+ablasi,Ablasi: regime NON-kausal (bocor),0.2398,0.0041,2.0772,0.0372,610.8636,10.4149,892.4901,5.774
+ablasi,Ablasi: statis R=1,0.2423,0.0019,2.1002,0.0176,617.0232,4.8715,894.6949,4.1143
+ablasi,Ablasi: tanpa shrinkage (s=1),0.2407,0.0024,2.0864,0.0221,613.1458,6.0212,893.6367,3.7248
+utama,CRIM (EAAI 2023),0.2493,,2.1602,,634.9555,,912.6323,
+utama,Chronos-2,0.2594,,2.2568,,660.6791,,939.1061,
+utama,Chronos-2+Kalender,0.2767,,2.4083,,704.6552,,951.8428,
+utama,Chronos-Bolt,0.2506,,2.1723,,638.3073,,907.6409,
+utama,Dinamis-error (ADE-sederhana),0.2554,,2.2137,,650.3934,,917.71,
+utama,Inverse-error,0.276,,2.4048,,703.0727,,969.2279,
+utama,KAN,0.6086,,5.2715,,1550.0302,,2006.3823,
+utama,Mamba,0.3986,,3.4796,,1015.3218,,1406.8806,
+utama,Median,0.257,,2.2345,,654.6857,,930.7927,
+utama,RAWE-GA (usulan),0.2463,0.0,2.1376,0.0,627.2872,0.0,902.7362,0.0
+utama,RAWE-GA tanpa gerbang,0.2417,0.0041,2.0949,0.0382,615.5262,10.4787,895.0897,6.5631
+utama,Random walk,0.229,,1.9739,,583.2865,,888.2425,
+utama,Rata-rata,0.2955,,2.5779,,752.695,,1025.8574,
+utama,Seasonal naive,0.7771,,6.7112,,1979.3539,,2261.5372,
+utama,Stacking (ridge+),0.2592,,2.2535,,660.1195,,924.8321,

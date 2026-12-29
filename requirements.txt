@@ -1,0 +1,13 @@
+# Versions of the CPU environment in which the gate, the baselines, the conventional regressors, the statistical tests,
+# the difference-in-differences analysis and the simulation were re-run (December 2026).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+xgboost==3.5.0
+optuna==5.1.0
+cma==4.6.0
+hijridate==2.7.0
+matplotlib==3.11.2
+requests
+# GPU part (Kaggle notebook only): torch and chronos-forecasting; see ENVIRONMENT.md

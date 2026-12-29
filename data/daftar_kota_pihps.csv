@@ -1,0 +1,111 @@
+province_id,provinsi,regency_id,kota,baris
+1,Aceh,1,Kota Banda Aceh,4590
+1,Aceh,2,Kota Lhokseumawe,4590
+1,Aceh,3,Kota Meulaboh,4590
+2,Sumatera Utara,455,Kota Gunung Sitoli,2727
+2,Sumatera Utara,4,Kota Medan,4590
+2,Sumatera Utara,7,Kota Padang Sidempuan,4590
+2,Sumatera Utara,6,Kota Pematang Siantar,4590
+2,Sumatera Utara,5,Kota Sibolga,4590
+3,Sumatera Barat,9,Kota Bukittinggi,4590
+3,Sumatera Barat,8,Kota Padang,4590
+4,Riau,11,Kota Dumai,4590
+4,Riau,10,Kota Pekanbaru,4590
+4,Riau,12,Kota Tembilahan,4590
+5,Kepulauan Riau,13,Kota Batam,4590
+5,Kepulauan Riau,14,Kota Tanjung Pinang,4590
+6,Jambi,16,Kab. Bungo,4590
+6,Jambi,15,Kota Jambi,4590
+7,Bengkulu,17,Kota Bengkulu,4590
+8,Sumatera Selatan,19,Kota Lubuk Linggau,4590
+8,Sumatera Selatan,18,Kota Palembang,4590
+9,Kepulauan Bangka Belitung,20,Kota Pangkal Pinang,4590
+9,Kepulauan Bangka Belitung,21,Kota Tanjung Pandan,4590
+10,Lampung,22,Kota Bandar Lampung,4590
+10,Lampung,23,Kota Metro,4590
+11,Banten,25,Kota Cilegon,4590
+11,Banten,24,Kota Serang,4590
+11,Banten,26,Kota Tangerang,4590
+12,Jawa Barat,27,Kota Bandung,4590
+12,Jawa Barat,30,Kota Bekasi,4590
+12,Jawa Barat,31,Kota Bogor,4590
+12,Jawa Barat,28,Kota Cirebon,4590
+12,Jawa Barat,103,Kab. Cirebon,4590
+12,Jawa Barat,32,Kota Depok,4590
+12,Jawa Barat,33,Kota Sukabumi,4590
+12,Jawa Barat,106,Kab. Tasikmalaya,4590
+12,Jawa Barat,29,Kota Tasikmalaya,4590
+13,DKI Jakarta,34,Kota Jakarta Pusat,4590
+14,Jawa Tengah,38,Kab. Banyumas,4590
+14,Jawa Tengah,166,Kab. Boyolali ,4590
+14,Jawa Tengah,39,Kab. Cilacap,4590
+14,Jawa Tengah,158,Kab. Karanganyar,4590
+14,Jawa Tengah,159,Kab. Klaten,4070
+14,Jawa Tengah,40,Kab. Kudus,4590
+14,Jawa Tengah,35,Kota Semarang,4590
+14,Jawa Tengah,151,Kab. Sragen,4070
+14,Jawa Tengah,144,Kab. Sukoharjo,4590
+14,Jawa Tengah,36,Kota Surakarta (Solo),4590
+14,Jawa Tengah,37,Kota Tegal,4590
+14,Jawa Tengah,165,Kab. Wonogiri,4070
+15,DI Yogyakarta,41,Kota Yogyakarta,4590
+16,Jawa Timur,46,Kab. Banyuwangi,4590
+16,Jawa Timur,135,Kota Blitar,4590
+16,Jawa Timur,45,Kab. Jember,4590
+16,Jawa Timur,44,Kota Kediri,4590
+16,Jawa Timur,47,Kota Madiun,4590
+16,Jawa Timur,43,Kota Malang,4590
+16,Jawa Timur,48,Kota Probolinggo,4590
+16,Jawa Timur,49,Kab. Sumenep,4590
+16,Jawa Timur,42,Kota Surabaya,4590
+17,Bali,319,Kab. Badung ,950
+17,Bali,50,Kota Denpasar,4590
+17,Bali,51,Kota Singaraja,4590
+17,Bali,315,Kab. Tabanan ,950
+18,Nusa Tenggara Barat,54,Kota Bima,4590
+18,Nusa Tenggara Barat,496,Kab. Lombok Timur,4590
+18,Nusa Tenggara Barat,52,Kota Mataram,4590
+18,Nusa Tenggara Barat,497,Kab. Sumbawa,4590
+19,Nusa Tenggara Timur,55,Kota Kupang,4590
+19,Nusa Tenggara Timur,56,Kota Maumere,4590
+19,Nusa Tenggara Timur,304,Kab. Sumba Timur,3030
+20,Kalimantan Barat,784,Kab. Sintang,3030
+20,Kalimantan Barat,57,Kota Pontianak,4590
+20,Kalimantan Barat,58,Kota Singkawang,4590
+21,Kalimantan Selatan,59,Kota Banjarmasin,4590
+21,Kalimantan Selatan,782,Kab. Kotabaru,3550
+21,Kalimantan Selatan,60,Kota Tanjung,4590
+22,Kalimantan Tengah,61,Kota Palangkaraya,4590
+22,Kalimantan Tengah,62,Kota Sampit,4590
+23,Kalimantan Timur,64,Kota Balikpapan,4590
+23,Kalimantan Timur,346,Kota Bontang,4590
+23,Kalimantan Timur,63,Kota Samarinda,4590
+24,Kalimantan Utara,340,Kab. Bulungan,4070
+24,Kalimantan Utara,348,Kab. Nunukan,430
+24,Kalimantan Utara,65,Kota Tarakan,4590
+25,Gorontalo,66,Kota Gorontalo,4590
+25,Gorontalo,245,Kab. Gorontalo,1470
+26,Sulawesi Selatan,68,Kab. Bulukumba,4590
+26,Sulawesi Selatan,67,Kota Makassar,4590
+26,Sulawesi Selatan,69,Kota Palopo,4590
+26,Sulawesi Selatan,70,Kota Parepare,4590
+26,Sulawesi Selatan,71,Kota Watampone,4590
+27,Sulawesi Tenggara,73,Kota Bau-Bau,4590
+27,Sulawesi Tenggara,72,Kota Kendari,4590
+28,Sulawesi Tengah,285,Kab. Banggai ,2520
+28,Sulawesi Tengah,74,Kota Palu,4590
+29,Sulawesi Utara,249,Kota Kotamobagu,3030
+29,Sulawesi Utara,75,Kota Manado,4590
+30,Sulawesi Barat,499,Kab. Majene,4590
+30,Sulawesi Barat,76,Kota Mamuju,4590
+30,Sulawesi Barat,498,Kab. Polewali Mandar,4590
+31,Maluku,77,Kota Ambon,4590
+31,Maluku,78,Kota Tual,4590
+32,Maluku Utara,79,Kota Ternate,4590
+33,Papua,80,Kota Jayapura,4590
+33,Papua,219,Kab. Jayawijaya,950
+33,Papua,81,Kab. Merauke,4590
+33,Papua,200,Kab. Mimika,3550
+33,Papua,205,Kab. Nabire,950
+34,Papua Barat,82,Kab. Manokwari,4590
+34,Papua Barat,83,Kota Sorong,4590

@@ -1,0 +1,280 @@
+dataset,method,hp,val_MAE
+Banjarmasin_bawang_merah,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",3540.885701893087
+Banjarmasin_bawang_merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",4271.588779580063
+Banjarmasin_bawang_merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",4593.335659073672
+Banjarmasin_bawang_merah_ukuran_sedang,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",3539.9029044106674
+Banjarmasin_bawang_merah_ukuran_sedang,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",4271.213317431019
+Banjarmasin_bawang_merah_ukuran_sedang,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",4613.079325317672
+Banjarmasin_bawang_putih,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",1502.4759211223284
+Banjarmasin_bawang_putih,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1800.0598135014961
+Banjarmasin_bawang_putih,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",2038.5858363257432
+Banjarmasin_bawang_putih_ukuran_sedang,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",1512.967912326926
+Banjarmasin_bawang_putih_ukuran_sedang,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1813.2029304725838
+Banjarmasin_bawang_putih_ukuran_sedang,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",2051.7654493261625
+Banjarmasin_beras,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",127.9239183361158
+Banjarmasin_beras,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",290.45408270431676
+Banjarmasin_beras,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",414.813467997331
+Banjarmasin_beras_kualitas_bawah_i,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",77.6096104100454
+Banjarmasin_beras_kualitas_bawah_i,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",213.5947607244624
+Banjarmasin_beras_kualitas_bawah_i,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",263.7330882891425
+Banjarmasin_beras_kualitas_bawah_ii,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",115.13716785546659
+Banjarmasin_beras_kualitas_bawah_ii,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",251.01673558989916
+Banjarmasin_beras_kualitas_bawah_ii,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",427.19350739174394
+Banjarmasin_beras_kualitas_medium_i,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",284.37868624761404
+Banjarmasin_beras_kualitas_medium_i,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",699.2257986415608
+Banjarmasin_beras_kualitas_medium_i,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.1}",1514.8942796085748
+Banjarmasin_beras_kualitas_medium_ii,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",278.81177668077953
+Banjarmasin_beras_kualitas_medium_ii,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",451.83632649059575
+Banjarmasin_beras_kualitas_medium_ii,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",694.5004373571581
+Banjarmasin_beras_kualitas_super_i,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",106.80485488931724
+Banjarmasin_beras_kualitas_super_i,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",108.34160213432571
+Banjarmasin_beras_kualitas_super_i,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.1}",162.1652388297324
+Banjarmasin_beras_kualitas_super_ii,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",102.02647245583071
+Banjarmasin_beras_kualitas_super_ii,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",108.68853568715446
+Banjarmasin_beras_kualitas_super_ii,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",155.96905341436866
+Banjarmasin_cabai_merah,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",7289.548577332618
+Banjarmasin_cabai_merah,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",7319.216960024374
+Banjarmasin_cabai_merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",7776.788770099482
+Banjarmasin_cabai_merah_besar,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",7613.65328502203
+Banjarmasin_cabai_merah_besar,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",7741.951259104927
+Banjarmasin_cabai_merah_besar,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",8382.425026509736
+Banjarmasin_cabai_merah_keriting,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",7660.668730814001
+Banjarmasin_cabai_merah_keriting,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",7762.080244760647
+Banjarmasin_cabai_merah_keriting,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",8098.315597895177
+Banjarmasin_cabai_rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",6180.457779137041
+Banjarmasin_cabai_rawit,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",6538.187817318336
+Banjarmasin_cabai_rawit,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",6905.149210450619
+Banjarmasin_cabai_rawit_hijau,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",4587.79997911739
+Banjarmasin_cabai_rawit_hijau,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",4752.1509328758475
+Banjarmasin_cabai_rawit_hijau,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",5220.731496706315
+Banjarmasin_cabai_rawit_merah,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",8327.029560910394
+Banjarmasin_cabai_rawit_merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",8657.47295442644
+Banjarmasin_cabai_rawit_merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",9006.462539281098
+Banjarmasin_daging_ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",907.492788688658
+Banjarmasin_daging_ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",970.6488982777634
+Banjarmasin_daging_ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",1082.5506062181944
+Banjarmasin_daging_ayam_ras_segar,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",903.9006219320504
+Banjarmasin_daging_ayam_ras_segar,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",967.8875947086913
+Banjarmasin_daging_ayam_ras_segar,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",1086.4292589168115
+Banjarmasin_daging_sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",688.5781766981321
+Banjarmasin_daging_sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",940.0429929436791
+Banjarmasin_daging_sapi,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",2326.9284572664806
+Banjarmasin_daging_sapi_kualitas_1,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",962.495460302654
+Banjarmasin_daging_sapi_kualitas_1,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",1323.9146653268149
+Banjarmasin_daging_sapi_kualitas_1,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",2147.273527328436
+Banjarmasin_daging_sapi_kualitas_2,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",827.0023832779978
+Banjarmasin_daging_sapi_kualitas_2,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",1260.514839821205
+Banjarmasin_daging_sapi_kualitas_2,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",2674.940255128717
+Banjarmasin_gula_pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",148.34770856833924
+Banjarmasin_gula_pasir,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",296.33502602018865
+Banjarmasin_gula_pasir,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.1}",335.97344332657445
+Banjarmasin_gula_pasir_kualitas_premium,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",129.16135615835748
+Banjarmasin_gula_pasir_kualitas_premium,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",178.90496163291928
+Banjarmasin_gula_pasir_kualitas_premium,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",378.7152701124874
+Banjarmasin_gula_pasir_lokal,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",241.86963806155427
+Banjarmasin_gula_pasir_lokal,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",364.49514490826573
+Banjarmasin_gula_pasir_lokal,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",391.8420796875063
+Banjarmasin_minyak_goreng,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",102.2469814094059
+Banjarmasin_minyak_goreng,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",154.5096578100428
+Banjarmasin_minyak_goreng,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",185.92766038224968
+Banjarmasin_minyak_goreng_curah,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",209.88533279433156
+Banjarmasin_minyak_goreng_curah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",238.3526053960071
+Banjarmasin_minyak_goreng_curah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",298.96776419458104
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",85.7003557335693
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",119.19377851199178
+Banjarmasin_minyak_goreng_kemasan_bermerk_1,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",140.8554840330874
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",103.57011659096361
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",123.57977877028063
+Banjarmasin_minyak_goreng_kemasan_bermerk_2,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",146.26026092294566
+Banjarmasin_telur_ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",792.3052427610374
+Banjarmasin_telur_ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",905.6311820205259
+Banjarmasin_telur_ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",1048.1581606918296
+Banjarmasin_telur_ayam_ras_segar,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",791.3978013219374
+Banjarmasin_telur_ayam_ras_segar,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",905.764898350013
+Banjarmasin_telur_ayam_ras_segar,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",1048.2599171698516
+ETTh1_OT,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",1.1291046068615644
+ETTh1_OT,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",1.143737343206289
+ETTh1_OT,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",1.174507929748208
+Banjarmasin_hujan_mingguan,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",35.12740273115302
+Banjarmasin_hujan_mingguan,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",32.502219653179196
+Banjarmasin_hujan_mingguan,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",32.700214293026725
+PIHPS_Kab_Kotabaru_Beras,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",124.94875634501585
+PIHPS_Kab_Kotabaru_Beras,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",296.50896648518716
+PIHPS_Kab_Kotabaru_Beras,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",552.6903897650739
+PIHPS_Kab_Kotabaru_Bawang_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.1}",3718.733885465745
+PIHPS_Kab_Kotabaru_Bawang_Merah,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",3734.0747466731514
+PIHPS_Kab_Kotabaru_Bawang_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",3924.8459757638393
+PIHPS_Kab_Kotabaru_Bawang_Putih,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",754.0481418898823
+PIHPS_Kab_Kotabaru_Bawang_Putih,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",827.3530220941999
+PIHPS_Kab_Kotabaru_Bawang_Putih,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",980.3746794508677
+PIHPS_Kab_Kotabaru_Cabai_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.1}",7050.189648439519
+PIHPS_Kab_Kotabaru_Cabai_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",7385.439153409212
+PIHPS_Kab_Kotabaru_Cabai_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",7775.13412889221
+PIHPS_Kab_Kotabaru_Cabai_Rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",6189.962389249844
+PIHPS_Kab_Kotabaru_Cabai_Rawit,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",6183.006998036127
+PIHPS_Kab_Kotabaru_Cabai_Rawit,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",6416.131712678429
+PIHPS_Kab_Kotabaru_Daging_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",1656.3466111346909
+PIHPS_Kab_Kotabaru_Daging_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",1773.1958097223662
+PIHPS_Kab_Kotabaru_Daging_Ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",1849.6361228289618
+PIHPS_Kab_Kotabaru_Daging_Sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",955.3492204197404
+PIHPS_Kab_Kotabaru_Daging_Sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",902.9511948587864
+PIHPS_Kab_Kotabaru_Daging_Sapi,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",1578.6719728271582
+PIHPS_Kab_Kotabaru_Telur_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",375.8839878544186
+PIHPS_Kab_Kotabaru_Telur_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",603.1635996935771
+PIHPS_Kab_Kotabaru_Telur_Ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",701.5523919991658
+PIHPS_Kab_Kotabaru_Gula_Pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",47.46192011111045
+PIHPS_Kab_Kotabaru_Gula_Pasir,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",116.91009791244616
+PIHPS_Kab_Kotabaru_Gula_Pasir,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",126.6355544863659
+PIHPS_Kab_Kotabaru_Minyak_Goreng,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",97.48645892754224
+PIHPS_Kab_Kotabaru_Minyak_Goreng,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",116.41755157519513
+PIHPS_Kab_Kotabaru_Minyak_Goreng,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",151.95538374087658
+PIHPS_Kota_Tanjung_Beras,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",212.15615687715288
+PIHPS_Kota_Tanjung_Beras,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",240.93254751104507
+PIHPS_Kota_Tanjung_Beras,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",249.61734768794224
+PIHPS_Kota_Tanjung_Bawang_Merah,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",3851.652858532595
+PIHPS_Kota_Tanjung_Bawang_Merah,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",4377.386264104606
+PIHPS_Kota_Tanjung_Bawang_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",4690.551394696374
+PIHPS_Kota_Tanjung_Bawang_Putih,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",1228.5009556559933
+PIHPS_Kota_Tanjung_Bawang_Putih,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1396.599797411984
+PIHPS_Kota_Tanjung_Bawang_Putih,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",1695.2786733112314
+PIHPS_Kota_Tanjung_Cabai_Merah,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",8789.359689786415
+PIHPS_Kota_Tanjung_Cabai_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",8656.459418360611
+PIHPS_Kota_Tanjung_Cabai_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",9289.2566013038
+PIHPS_Kota_Tanjung_Cabai_Rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",7731.351076605766
+PIHPS_Kota_Tanjung_Cabai_Rawit,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",7458.858548856144
+PIHPS_Kota_Tanjung_Cabai_Rawit,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",7983.2180213234515
+PIHPS_Kota_Tanjung_Daging_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",2471.1177520987526
+PIHPS_Kota_Tanjung_Daging_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",2487.201820956143
+PIHPS_Kota_Tanjung_Daging_Ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",2683.4169179269857
+PIHPS_Kota_Tanjung_Daging_Sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",110.64300029328787
+PIHPS_Kota_Tanjung_Daging_Sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",933.3906461032295
+PIHPS_Kota_Tanjung_Daging_Sapi,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",1474.959169190512
+PIHPS_Kota_Tanjung_Telur_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",832.1674746742872
+PIHPS_Kota_Tanjung_Telur_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",879.8457842655729
+PIHPS_Kota_Tanjung_Telur_Ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",956.0838830463238
+PIHPS_Kota_Tanjung_Gula_Pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",236.56660358489108
+PIHPS_Kota_Tanjung_Gula_Pasir,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",253.91205900048303
+PIHPS_Kota_Tanjung_Gula_Pasir,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",338.1929904671907
+PIHPS_Kota_Tanjung_Minyak_Goreng,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",70.81941437888459
+PIHPS_Kota_Tanjung_Minyak_Goreng,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",134.36741127340136
+PIHPS_Kota_Tanjung_Minyak_Goreng,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",144.55516165694365
+PIHPS_Kota_Pontianak_Beras,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",90.81517332781726
+PIHPS_Kota_Pontianak_Beras,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",211.46786799524224
+PIHPS_Kota_Pontianak_Beras,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",194.06713691279006
+PIHPS_Kota_Pontianak_Bawang_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",2822.3982956493955
+PIHPS_Kota_Pontianak_Bawang_Merah,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",2719.556413857678
+PIHPS_Kota_Pontianak_Bawang_Merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.1}",2796.260098100233
+PIHPS_Kota_Pontianak_Bawang_Putih,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",1460.8705283291952
+PIHPS_Kota_Pontianak_Bawang_Putih,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",1878.4746567922239
+PIHPS_Kota_Pontianak_Bawang_Putih,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",2152.6416872453096
+PIHPS_Kota_Pontianak_Cabai_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.1}",8020.154312013892
+PIHPS_Kota_Pontianak_Cabai_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",7809.315945797006
+PIHPS_Kota_Pontianak_Cabai_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",8006.026841133283
+PIHPS_Kota_Pontianak_Cabai_Rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",9603.269420736433
+PIHPS_Kota_Pontianak_Cabai_Rawit,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",9906.865456213583
+PIHPS_Kota_Pontianak_Cabai_Rawit,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",10914.64929658467
+PIHPS_Kota_Pontianak_Daging_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",2415.8671737759923
+PIHPS_Kota_Pontianak_Daging_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",2324.634379132681
+PIHPS_Kota_Pontianak_Daging_Ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.1}",2431.924347665713
+PIHPS_Kota_Pontianak_Daging_Sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",651.660911177045
+PIHPS_Kota_Pontianak_Daging_Sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",923.9553002933732
+PIHPS_Kota_Pontianak_Daging_Sapi,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",2371.9699136608497
+PIHPS_Kota_Pontianak_Telur_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",1080.534071049885
+PIHPS_Kota_Pontianak_Telur_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1082.9798009449362
+PIHPS_Kota_Pontianak_Telur_Ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",1184.2925757633805
+PIHPS_Kota_Pontianak_Gula_Pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",202.30737648701952
+PIHPS_Kota_Pontianak_Gula_Pasir,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",281.21754255701035
+PIHPS_Kota_Pontianak_Gula_Pasir,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",416.3680866790325
+PIHPS_Kota_Pontianak_Minyak_Goreng,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",179.76844179820188
+PIHPS_Kota_Pontianak_Minyak_Goreng,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",263.1489873490596
+PIHPS_Kota_Pontianak_Minyak_Goreng,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",311.45480552353456
+PIHPS_Kota_Palangkaraya_Beras,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",148.05195146208158
+PIHPS_Kota_Palangkaraya_Beras,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",183.67277570168747
+PIHPS_Kota_Palangkaraya_Beras,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",199.13229813649642
+PIHPS_Kota_Palangkaraya_Bawang_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",3183.1175786183762
+PIHPS_Kota_Palangkaraya_Bawang_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",3436.368092362923
+PIHPS_Kota_Palangkaraya_Bawang_Merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",3471.9377197494737
+PIHPS_Kota_Palangkaraya_Bawang_Putih,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",1104.4329836611166
+PIHPS_Kota_Palangkaraya_Bawang_Putih,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1215.0755771148179
+PIHPS_Kota_Palangkaraya_Bawang_Putih,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",1396.031620643274
+PIHPS_Kota_Palangkaraya_Cabai_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.1}",6307.499720942703
+PIHPS_Kota_Palangkaraya_Cabai_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",7166.098055466585
+PIHPS_Kota_Palangkaraya_Cabai_Merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",7094.183696961833
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",8047.6945099211935
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",8124.941796313971
+PIHPS_Kota_Palangkaraya_Cabai_Rawit,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",8510.39940313583
+PIHPS_Kota_Palangkaraya_Daging_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",2556.654828191595
+PIHPS_Kota_Palangkaraya_Daging_Ayam,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",2629.5658237992157
+PIHPS_Kota_Palangkaraya_Daging_Ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",2776.143472734375
+PIHPS_Kota_Palangkaraya_Daging_Sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",251.7708915910008
+PIHPS_Kota_Palangkaraya_Daging_Sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",199.1494073889373
+PIHPS_Kota_Palangkaraya_Daging_Sapi,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",452.05830924467836
+PIHPS_Kota_Palangkaraya_Telur_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",729.1496367573897
+PIHPS_Kota_Palangkaraya_Telur_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",903.5318234636977
+PIHPS_Kota_Palangkaraya_Telur_Ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",1018.3931947032692
+PIHPS_Kota_Palangkaraya_Gula_Pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",222.28145349702203
+PIHPS_Kota_Palangkaraya_Gula_Pasir,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",502.1529760108372
+PIHPS_Kota_Palangkaraya_Gula_Pasir,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",1016.2777172825597
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,SVR,"{""C"": 3.0, ""epsilon"": 0.05}",67.86542413884249
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",78.58694593731661
+PIHPS_Kota_Palangkaraya_Minyak_Goreng,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",101.64436573350255
+PIHPS_Kota_Samarinda_Beras,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",176.0480949195313
+PIHPS_Kota_Samarinda_Beras,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",200.48120423974783
+PIHPS_Kota_Samarinda_Beras,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",218.31240856230983
+PIHPS_Kota_Samarinda_Bawang_Merah,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",3319.129811033778
+PIHPS_Kota_Samarinda_Bawang_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",3672.224046134323
+PIHPS_Kota_Samarinda_Bawang_Merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",3640.257972755341
+PIHPS_Kota_Samarinda_Bawang_Putih,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",1707.2041821444536
+PIHPS_Kota_Samarinda_Bawang_Putih,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1997.0506370819235
+PIHPS_Kota_Samarinda_Bawang_Putih,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",2477.6626635742537
+PIHPS_Kota_Samarinda_Cabai_Merah,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",5908.209815557535
+PIHPS_Kota_Samarinda_Cabai_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",6428.152638193174
+PIHPS_Kota_Samarinda_Cabai_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",6769.433749649002
+PIHPS_Kota_Samarinda_Cabai_Rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",6318.1236593367485
+PIHPS_Kota_Samarinda_Cabai_Rawit,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",6735.944756554306
+PIHPS_Kota_Samarinda_Cabai_Rawit,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",6822.093553332816
+PIHPS_Kota_Samarinda_Daging_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",2286.6169518858374
+PIHPS_Kota_Samarinda_Daging_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",2268.57466522783
+PIHPS_Kota_Samarinda_Daging_Ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",2286.5243816273273
+PIHPS_Kota_Samarinda_Daging_Sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",1705.1104376447686
+PIHPS_Kota_Samarinda_Daging_Sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",2753.6477176104327
+PIHPS_Kota_Samarinda_Daging_Sapi,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",3589.474552035623
+PIHPS_Kota_Samarinda_Telur_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",739.7391585207201
+PIHPS_Kota_Samarinda_Telur_Ayam,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",790.212867088213
+PIHPS_Kota_Samarinda_Telur_Ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",875.6891704107107
+PIHPS_Kota_Samarinda_Gula_Pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",289.11127191878296
+PIHPS_Kota_Samarinda_Gula_Pasir,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",348.3226893793721
+PIHPS_Kota_Samarinda_Gula_Pasir,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",540.7689813556404
+PIHPS_Kota_Samarinda_Minyak_Goreng,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",212.67927503180226
+PIHPS_Kota_Samarinda_Minyak_Goreng,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",254.74018427113285
+PIHPS_Kota_Samarinda_Minyak_Goreng,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",299.3708783279103
+PIHPS_Kota_Balikpapan_Beras,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",162.75545618200877
+PIHPS_Kota_Balikpapan_Beras,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",250.26219596751915
+PIHPS_Kota_Balikpapan_Beras,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",261.4596255226163
+PIHPS_Kota_Balikpapan_Bawang_Merah,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",2675.4301469670845
+PIHPS_Kota_Balikpapan_Bawang_Merah,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 1}",3026.413389513109
+PIHPS_Kota_Balikpapan_Bawang_Merah,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",2929.3202660609754
+PIHPS_Kota_Balikpapan_Bawang_Putih,SVR,"{""C"": 1.0, ""epsilon"": 0.05}",1604.7840647057023
+PIHPS_Kota_Balikpapan_Bawang_Putih,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",1890.1957266004306
+PIHPS_Kota_Balikpapan_Bawang_Putih,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.1}",2006.2010225979566
+PIHPS_Kota_Balikpapan_Cabai_Merah,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",6473.924486228415
+PIHPS_Kota_Balikpapan_Cabai_Merah,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",6769.458456708134
+PIHPS_Kota_Balikpapan_Cabai_Merah,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",7118.414287369928
+PIHPS_Kota_Balikpapan_Cabai_Rawit,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",7527.09992616807
+PIHPS_Kota_Balikpapan_Cabai_Rawit,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",7749.084432200872
+PIHPS_Kota_Balikpapan_Cabai_Rawit,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",8117.325328060339
+PIHPS_Kota_Balikpapan_Daging_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",2275.061698439645
+PIHPS_Kota_Balikpapan_Daging_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",2194.434908072469
+PIHPS_Kota_Balikpapan_Daging_Ayam,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",2502.3648453389123
+PIHPS_Kota_Balikpapan_Daging_Sapi,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",1851.7350793434287
+PIHPS_Kota_Balikpapan_Daging_Sapi,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",2913.204991278776
+PIHPS_Kota_Balikpapan_Daging_Sapi,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.1}",3304.885808553012
+PIHPS_Kota_Balikpapan_Telur_Ayam,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",734.9538019756666
+PIHPS_Kota_Balikpapan_Telur_Ayam,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 5}",1073.2479674248482
+PIHPS_Kota_Balikpapan_Telur_Ayam,XGBoost,"{""max_depth"": 6, ""learning_rate"": 0.05}",1215.9998338867138
+PIHPS_Kota_Balikpapan_Gula_Pasir,SVR,"{""C"": 0.3, ""epsilon"": 0.1}",160.58058518986033
+PIHPS_Kota_Balikpapan_Gula_Pasir,Random Forest,"{""max_depth"": 8, ""min_samples_leaf"": 1}",183.5672061376226
+PIHPS_Kota_Balikpapan_Gula_Pasir,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",205.57020084710462
+PIHPS_Kota_Balikpapan_Minyak_Goreng,SVR,"{""C"": 0.3, ""epsilon"": 0.05}",249.3649554919601
+PIHPS_Kota_Balikpapan_Minyak_Goreng,Random Forest,"{""max_depth"": null, ""min_samples_leaf"": 5}",282.47702861602227
+PIHPS_Kota_Balikpapan_Minyak_Goreng,XGBoost,"{""max_depth"": 3, ""learning_rate"": 0.05}",390.1529018175609
