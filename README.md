@@ -10,7 +10,7 @@ Code, processed data and cached forecasts for the manuscript
 
 | Path | Content |
 |---|---|
-| `notebooks/FAITH_Revisi_MultiKota.ipynb` | Kaggle notebook (GPU) that downloads PIHPS data and produces the member forecasts (Chronos-Bolt, Chronos-2, Chronos-2 with calendar covariates, KAN, Mamba), runs the gate, the baselines and the ablations. |
+| `notebooks/FAITH_Revisi_MultiKota.ipynb` | Kaggle notebook (GPU) that downloads PIHPS data and produces the member forecasts (Chronos-Bolt, Chronos-2, Chronos-2 with calendar covariates, KAN, Mamba), runs the gate, the baselines and the ablations. Final version, used for the multi-city runs; the optimiser comparison (Table 11) comes from an earlier run in which BO-GP used five seeds on three series (see the note in the notebook's first cell). |
 | `src/pipeline_core.py` | The notebook's functions without the PyTorch model classes, so that the gate, the GA and the baselines run on CPU from cached forecasts. |
 | `src/run_offline.py` | Re-runs the Banjarmasin series, rainfall and ETTh1 from `data/cache/*/cache_preds.npz`, with the random walk as sixth member (GA optimiser only). |
 | `src/ml_baselines.py` | SVR, random forest and XGBoost baselines and the component baselines (best validation member, mean of all members) for all 93 series. |
