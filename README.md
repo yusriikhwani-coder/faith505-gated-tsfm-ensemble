@@ -3,7 +3,7 @@
 Code, processed data and cached forecasts for the manuscript
 
 > Y. Ikhwani, M. Rasyidan, and M. Hasbi, "Statistically Gated Hierarchical Ensembles of Time-Series Foundation Models
-> for Food-Price Forecasting under Market Variability: Diebold–Mariano Pruning with an Auditable Fallback,"
+> for Food-Price Forecasting under Market Variability,"
 > *Journal of Future Artificial Intelligence and Technologies* (under review, submission 505).
 
 ## What is where
